@@ -39,22 +39,14 @@ bool CycleReversal(List<T>& list) {
 		current->next = prev;
 
 		if (next == list_head) {
-			/*found_cycle = true;
-
-			prev = current;
-			current = next;
-			break;*/
+		
 			found_cycle = true;
 			break;
 
 		}
 
 		if (next != nullptr && next->next == current) {
-			/*found_cycle = true;
-
-			prev = current;
-			current = next;
-			break;*/
+		
 			found_cycle = true;
 			break;
 		}
@@ -68,15 +60,7 @@ bool CycleReversal(List<T>& list) {
 		}
 	}
 
-	/*typename List<T>::Node<T>* restore_current = prev;
-	typename List<T>::Node<T>* restore_prev = nullptr;
 
-	while (prev != nullptr) {
-		next = prev->next;
-		prev->next = current;
-		current = prev;
-		prev = next;
-	}*/
 	
 	return found_cycle;
 }
