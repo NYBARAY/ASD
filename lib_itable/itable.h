@@ -1,8 +1,11 @@
 #include "TVector.h"
 
 
+
 template <typename TKey, typename TValue>
 class ITable {
+private:
+	TVector<std::pair <TKey, TValue>> _raws;
 public:
 	virtual void insert(const TKey& Key, const TValue& val) = 0;
 	virtual TValue find(const TKey& Key) const = 0;
@@ -19,3 +22,4 @@ protected:
 
 	virtual ~ITable() = default;
 };
+
